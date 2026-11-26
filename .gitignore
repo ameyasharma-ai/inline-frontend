@@ -29,3 +29,9 @@ public/style.css
 
 # TODO 
 TODO.md
+# Security Safeguards
+.env.*
+*.key
+*.pem
+*service_account*.json
+*credentials*.json
